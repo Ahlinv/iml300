@@ -2,7 +2,7 @@
    and the screen-reader text all follow. (Use 1–3 short words in "title"; each word gets its own line on the cover.) */
 var SITE = {
   title: "Silent B",
-  tagline: "an archive of cited research"
+  tagline: "on the topic of Bi-Erasure"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
