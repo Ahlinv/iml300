@@ -3,36 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Queer Difficulty Index — an archive of cited testimony</title>
-    <script src="https://www.gstatic.com/firebasejs/8.2.3/firebase.js"></script>
-  <meta name="description" content="An index of documented experiences of LGBTQ people facing difficulty, from scholarship and first-person posts, with citations.">
+  <title>Silent B — an archive of cited research</title>
+  <meta name="description" content="An archive of published research on bisexual erasure, with citations.">
+  <meta property="og:title" content="Silent B">
+  <meta property="og:description" content="An archive of published research on bisexual erasure, with citations.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body data-page="">
+  <nav class="top" aria-label="Site">
+    <a class="btn" href="index.html" aria-current="page">Book</a>
+    <a class="btn" href="about.html">About</a>
+    <a class="btn" href="submit.html">Add a story</a>
+  </nav>
+  <h1 class="sr">Silent B</h1>
   <main>
-    <h1>Queer Difficulty Index</h1>
-    <p>An index of documented experiences of difficulty faced by LGBTQ people. Entries are drawn from published research (summarised) and from first-person posts (quoted directly, with author and username). Each lists its source. Format after the <a href="https://cyberfeminismindex.com" target="_blank">Cyberfeminism Index</a>.</p>
-    <div id="sketch"></div>
-    <p><small>Each line is one entry. Long = scholarly source, medium = social media post, short = submitted.</small></p>
+    <p class="small note center"><strong>Content note:</strong> some entries and stories might describe topic including discrimination, rejection and mental-health struggles. Need support now? In the US, call or text 988. More help related detail are on the <a href="about.html#support">About page</a>.</p>
 
-    <h2>Entries (<span id="count">0</span>)</h2>
-    <ol id="list"></ol>
+    <div class="row" id="filters" role="group" aria-label="Filter the book"></div>
 
-    <h2>Add a story</h2>
-    <p><small>Submissions will be stored via Firebase. If citing a social media post, give the platform and the poster's username.</small></p>
-    <form id="story-form">
-      <p><label>Title<br><input id="f-title" required></label></p>
-      <p><label>Story<br><textarea id="f-text" rows="6" required></textarea></label></p>
-      <p><label>Name or username (optional)<br><input id="f-name"></label></p>
-      <p><label>Source (paper, or platform + @username, optional)<br><input id="f-source"></label></p>
-      <p><button type="submit">Submit to index</button></p>
-    </form>
+    <div id="book-area">
+      <!-- Closed book (3D, three.js). role="img" + aria-label give it alt text. -->
+      <div id="stage" role="img" aria-label="A closed book."></div>
+
+      <!-- Open book: contents on the left, the entry on the right -->
+      <div id="spread" class="hide" role="region" aria-label="The open book">
+        <div class="page left">
+          <p class="small">Contents (<span id="count">0</span> pages)</p>
+          <ol id="list"></ol>
+        </div>
+        <div class="page right" id="right" title="Click the page to turn it">
+          <p class="small" id="kind"></p>
+          <h2 id="title" tabindex="-1"></h2>
+          <p class="small" id="source"></p>
+          <blockquote id="text"></blockquote>
+          <p class="num" id="num"></p>
+        </div>
+      </div>
+    </div>
+
+    <p id="hint" class="small center">Click the book or the button to open it.</p>
+    <div class="row">
+      <button id="open" type="button">Open the book</button>
+      <button id="prev" type="button" class="off">← Previous</button>
+      <button id="close" type="button" class="off">Close book</button>
+      <button id="next" type="button" class="off">Next →</button>
+    </div>
+    <div id="announce" class="sr" aria-live="polite"></div>
   </main>
 
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="../jsFile/site.js"></script>
+  <script src="../jsFile/firebase.js"></script>
   <script src="../jsFile/entries.js"></script>
+  <script src="../jsFile/book.js"></script>
   <script src="../jsFile/main.js"></script>
-  <script src="../jsFile/sketch.js"></script>
+  <script src="../jsFile/transition.js"></script>
+  <noscript><p class="center small">This page needs JavaScript to show its book.</p></noscript>
 </body>
 </html>

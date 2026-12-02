@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a story — Silent B</title>
+  <meta name="description" content="Share your own story anonymously.">
+  <meta property="og:title" content="Add a story — Silent B">
+  <meta property="og:description" content="Share your own story anonymously for review.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="Add a story">
+  <nav class="top" aria-label="Site">
+    <a class="btn" href="index.html">Book</a>
+    <a class="btn" href="about.html">About</a>
+    <a class="btn" href="submit.html" aria-current="page">Add a story</a>
+  </nav>
+  <h1 class="sr">Silent B</h1>
+  <main>
+    <h2>Add a story</h2>
+    <p>Share your experience of being bisexual in your own words. Stories are anonymous: please don’t include names, usernames, workplaces, schools or any detail that could identify you or anyone else. </p>
+    <p class="small note">This form is <strong>not monitored in real time</strong>. If you need support now, see the <a href="about.html#support">support links</a>.</p>
+    <form id="story-form">
+      <label>Title<br><input id="f-title" required maxlength="120"></label>
+      <label>Your story<br><textarea id="f-text" rows="8" required maxlength="1500"></textarea></label>
+      <label><input type="checkbox" id="f-consent" required> This is my own story. I understand it may be shown publicly, anonymously, once it has been reviewed.</label>
+      <p><button type="submit">Submit for review</button> <span id="form-msg" class="small" role="status"></span></p>
+    </form>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="../jsFile/site.js"></script>
+  <script src="../jsFile/firebase.js"></script>
+  <script src="../jsFile/submit.js"></script>
+  <script src="../jsFile/transition.js"></script>
+</body>
+</html>
+
