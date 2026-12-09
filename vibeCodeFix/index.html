@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveCode Stage</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/addons/p5.sound.min.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="live">● Live now</p>
+        <h1>LiveCode <span>Stage</span></h1>
+        <p class="sub">Watch the code perform. Make noise to speed it up. Then step onstage and type it yourself.</p>
+      </div>
+      <button id="mic">Turn on mic</button>
+    </header>
+    <nav id="tabs"></nav>
+    <section id="editor" tabindex="0">
+      <div class="bar">
+        <span id="file"></span>
+        <div>
+          <button class="mode active" data-mode="watch">▶ Watch</button>
+          <button class="mode" data-mode="play">⌨ Your turn</button>
+        </div>
+      </div>
+      <div class="progress"><div id="prog"></div></div>
+      <pre id="code"></pre>
+      <div id="art"></div>
+      <div class="out">
+        <div class="outhead"><span>Output</span><span id="stats"></span></div>
+        <div id="output">waiting for the finale…</div>
+      </div>
+    </section>
+    <p class="hint">Click anywhere for applause · move your mouse to steer the waves · louder = faster performer</p>
+  </main>
+  <script src="sketch.js"></script>
+</body>
+</html>

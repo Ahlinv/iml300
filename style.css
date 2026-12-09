@@ -1,3 +1,226 @@
-body{
-   background-color: lightgray;
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: lightgray;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout & Always-Visible Red Sidebar */
+.page-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100vh;
+  box-sizing: border-box;
+  background-color: #d92b2b;
+  padding: 32px 16px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Content (shifted right so it never hides behind the 180px sidebar) */
+.main-content {
+  margin-left: 180px;
+  padding: 28px 40px 40px 40px;
+  max-width: 1300px;
+  width: calc(100% - 180px);
+  box-sizing: border-box;
+}
+
+.main-content section {
+  margin-bottom: 48px;
+  scroll-margin-top: 24px;
+}
+
+/* Projects Section */
+.project-block {
+  margin-bottom: 28px;
+}
+
+.project-links {
+  display: flex;
+  gap: 16px;
+}
+
+.project-iframe-wrapper {
+  width: 480px;
+  height: 480px;
+  margin-top: 10px;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.project-iframe-wrapper iframe {
+  width: 600px;
+  height: 600px;
+  border: none;
+  transform: scale(0.8);
+  transform-origin: 0 0;
+}
+
+/* p5.js Exercises Grid */
+.exercises-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.sketch-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sketch-card a {
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.sketch-card a:hover {
+  text-decoration: underline;
+}
+
+.iframe-wrapper {
+  width: 360px;
+  height: 360px;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.iframe-wrapper iframe {
+  width: 600px;
+  height: 600px;
+  border: none;
+  overflow: hidden;
+  transform: scale(0.6);
+  transform-origin: 0 0;
+}
+
+/* Vibe Coding Grid */
+.vibe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.vibe-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vibe-card > a {
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.vibe-card > a:hover {
+  text-decoration: underline;
+}
+
+/* Widescreen preview: 1200x750 scaled down to 480x300 */
+.vibe-iframe-wrapper {
+  width: 480px;
+  height: 300px;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.vibe-iframe-wrapper iframe {
+  width: 1200px;
+  height: 750px;
+  border: none;
+  transform: scale(0.4);
+  transform-origin: 0 0;
+}
+
+/* Styled placeholder card for Claude Artifacts (which block iframes) */
+.vibe-link-placeholder {
+  width: 480px;
+  height: 300px;
+  box-sizing: border-box;
+  background-color: #e8e8e8;
+  border: 1px dashed #888;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #222;
+  transition: background-color 0.2s;
+}
+
+.vibe-link-placeholder:hover {
+  background-color: #dcdcdc;
+}
+
+.vibe-link-placeholder span {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.project-web-wrapper {
+  width: 600px;
+  height: 375px;
+  max-width: 100%;
+  margin-top: 10px;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.project-web-wrapper iframe {
+  width: 1200px;
+  height: 750px;
+  border: none;
+  transform: scale(0.5);
+  transform-origin: 0 0;
+}
+.project-desc {
+  max-width: 600px;
+  margin: 6px 0 12px 0;
+  color: #333;
+  line-height: 1.5;
+  font-size: 0.95rem;
 }

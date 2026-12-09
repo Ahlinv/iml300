@@ -1,0 +1,259 @@
+/* Theme colors */
+:root {
+  --bg: #ffffff;
+  --fg: #7c632c;
+  --card: #221e1a;
+  --muted: #9b927f;
+  --border: #a5a2a0;
+  --pri: #37daff;
+  --acc: #dcff7a;
+  --str: #8fd694;
+  --num: #6fb7e8;
+  --com: #7a7262;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Times New Roman", Times, serif;
+  overflow-x: hidden;
+}
+
+/* Page layout and background canvas */
+canvas.bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  font-family: inherit;
+}
+
+/* Header and title */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.live {
+  color: var(--acc);
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin: 0;
+}
+h1 {
+  font-family: inherit;
+  font-size: clamp(40px, 8vw, 72px);
+  margin: 4px 0;
+}
+h1 span,
+.glow {
+  color: var(--pri);
+  text-shadow: 0 0 24px rgba(245, 184, 61, 0.6);
+}
+.sub {
+  color: var(--muted);
+  max-width: 420px;
+}
+
+/* Buttons and challenge navigation */
+button {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+button:hover {
+  color: var(--fg);
+  border-color: var(--pri);
+}
+#mic {
+  color: var(--pri);
+  border-color: var(--pri);
+  padding: 12px 16px;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+nav button.active,
+.mode.active {
+  background: var(--pri);
+  color: var(--bg);
+  border-color: var(--pri);
+}
+.mode {
+  border: none;
+  padding: 4px 8px;
+}
+
+/* Code editor and progress */
+#editor {
+  background: rgba(34, 30, 26, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  transition: transform 0.1s;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+#editor:focus {
+  border-color: var(--pri);
+}
+.bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+.progress {
+  height: 2px;
+  background: var(--border);
+}
+#prog {
+  height: 100%;
+  width: 0;
+  background: var(--pri);
+  box-shadow: 0 0 12px var(--pri);
+}
+
+/* Code typography and syntax highlighting */
+pre {
+  min-height: 260px;
+  margin: 0;
+  padding: 24px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre;
+}
+.ln {
+  display: inline-block;
+  width: 2em;
+  margin-right: 1.5em;
+  text-align: right;
+  color: #5a5346;
+  user-select: none;
+}
+.k {
+  color: var(--acc);
+}
+.s {
+  color: var(--str);
+}
+.n {
+  color: var(--num);
+}
+.f {
+  color: var(--pri);
+}
+.c {
+  color: var(--com);
+  font-style: italic;
+}
+.done {
+  color: var(--pri);
+}
+.todo {
+  color: #5a5346;
+}
+.caret {
+  display: inline-block;
+  width: 0.6ch;
+  height: 1.1em;
+  vertical-align: -0.15em;
+  background: var(--pri);
+  animation: blink 1s steps(1) infinite;
+}
+
+/* Drawing canvas */
+#art {
+  border-top: 1px solid var(--border);
+  padding: 16px;
+  display: none;
+}
+#art.show {
+  display: block;
+}
+#art canvas {
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+}
+
+/* Console output */
+.out {
+  border-top: 1px solid var(--border);
+  padding: 12px 24px;
+  font-size: 14px;
+}
+.outhead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+#output {
+  color: var(--str);
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* Footer hint */
+.hint {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 32px;
+}
+
+/* Interaction effects */
+.burst {
+  position: fixed;
+  z-index: 50;
+  pointer-events: none;
+  font-size: 24px;
+  font-weight: 700;
+  animation: burst 0.6s ease-out forwards;
+}
+@keyframes burst {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -90%) scale(1.4);
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
