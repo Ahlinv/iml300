@@ -11,7 +11,6 @@ body {
 
 /* Layout & Always-Visible Red Sidebar */
 .page-layout {
-  display: flex;
   min-height: 100vh;
 }
 
@@ -47,7 +46,7 @@ body {
   background-color: rgba(255, 255, 255, 0.2);
 }
 
-/* Main Content (shifted right so it never hides behind the 180px sidebar) */
+/* Main Content */
 .main-content {
   margin-left: 180px;
   padding: 28px 40px 40px 40px;
@@ -61,13 +60,54 @@ body {
   scroll-margin-top: 24px;
 }
 
+/* Shared Iframe Wrapper & Card Link Styles */
+.project-iframe-wrapper,
+.project-web-wrapper,
+.iframe-wrapper,
+.vibe-iframe-wrapper {
+  max-width: 100%;
+  overflow: hidden;
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.project-iframe-wrapper iframe,
+.project-web-wrapper iframe,
+.iframe-wrapper iframe,
+.vibe-iframe-wrapper iframe {
+  border: none;
+  transform-origin: 0 0;
+}
+
+.sketch-card a,
+.vibe-card > a {
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.sketch-card a:hover,
+.vibe-card > a:hover {
+  text-decoration: underline;
+}
+
 /* Projects Section */
 .project-block {
   margin-bottom: 28px;
 }
 
+.project-desc {
+  max-width: 600px;
+  margin: 6px 0 12px 0;
+  color: #333;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
 .project-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
 }
 
@@ -75,24 +115,30 @@ body {
   width: 480px;
   height: 480px;
   margin-top: 10px;
-  overflow: hidden;
-  background-color: white;
-  border: 1px solid #aaa;
-  border-radius: 8px;
 }
 
 .project-iframe-wrapper iframe {
   width: 600px;
   height: 600px;
-  border: none;
   transform: scale(0.8);
-  transform-origin: 0 0;
+}
+
+.project-web-wrapper {
+  width: 600px;
+  height: 375px;
+  margin-top: 10px;
+}
+
+.project-web-wrapper iframe {
+  width: 1200px;
+  height: 750px;
+  transform: scale(0.5);
 }
 
 /* p5.js Exercises Grid */
 .exercises-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
   gap: 24px;
   margin-top: 16px;
 }
@@ -103,38 +149,22 @@ body {
   gap: 10px;
 }
 
-.sketch-card a {
-  font-weight: bold;
-  color: #222;
-  text-decoration: none;
-}
-
-.sketch-card a:hover {
-  text-decoration: underline;
-}
-
 .iframe-wrapper {
   width: 360px;
   height: 360px;
-  overflow: hidden;
-  background-color: white;
-  border: 1px solid #aaa;
-  border-radius: 8px;
 }
 
 .iframe-wrapper iframe {
   width: 600px;
   height: 600px;
-  border: none;
   overflow: hidden;
   transform: scale(0.6);
-  transform-origin: 0 0;
 }
 
 /* Vibe Coding Grid */
 .vibe-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr));
   gap: 24px;
   margin-top: 16px;
 }
@@ -145,37 +175,21 @@ body {
   gap: 10px;
 }
 
-.vibe-card > a {
-  font-weight: bold;
-  color: #222;
-  text-decoration: none;
-}
-
-.vibe-card > a:hover {
-  text-decoration: underline;
-}
-
-/* Widescreen preview: 1200x750 scaled down to 480x300 */
 .vibe-iframe-wrapper {
   width: 480px;
   height: 300px;
-  overflow: hidden;
-  background-color: white;
-  border: 1px solid #aaa;
-  border-radius: 8px;
 }
 
 .vibe-iframe-wrapper iframe {
   width: 1200px;
   height: 750px;
-  border: none;
   transform: scale(0.4);
-  transform-origin: 0 0;
 }
 
-/* Styled placeholder card for Claude Artifacts (which block iframes) */
+/* Styled placeholder card for Claude Artifacts */
 .vibe-link-placeholder {
   width: 480px;
+  max-width: 100%;
   height: 300px;
   box-sizing: border-box;
   background-color: #e8e8e8;
@@ -199,28 +213,38 @@ body {
   font-weight: bold;
   font-size: 1.1rem;
 }
-.project-web-wrapper {
-  width: 600px;
-  height: 375px;
-  max-width: 100%;
-  margin-top: 10px;
-  overflow: hidden;
-  background-color: white;
-  border: 1px solid #aaa;
-  border-radius: 8px;
+
+/* Mobile & Tablet Adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    position: sticky;
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    gap: 8px;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .main-content section {
+    scroll-margin-top: 72px;
+  }
+}
+.vibe-desc {
+  margin: 0;
+  color: #333;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  max-width: 480px;
 }
 
-.project-web-wrapper iframe {
-  width: 1200px;
-  height: 750px;
-  border: none;
-  transform: scale(0.5);
-  transform-origin: 0 0;
-}
-.project-desc {
-  max-width: 600px;
-  margin: 6px 0 12px 0;
-  color: #333;
-  line-height: 1.5;
-  font-size: 0.95rem;
+.vibe-card .vibe-iframe-wrapper,
+.vibe-card .vibe-link-placeholder {
+  margin-top: auto;
 }

@@ -1,164 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Yuheng's Homepage</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuheng's Homepage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-layout">
+    <nav class="sidebar" aria-label="Section Navigation">
+      <a href="#about">About</a>
+      <a href="#presentation">Presentation</a>
+      <a href="#projects">Projects</a>
+      <a href="#exercises">Exercises</a>
+      <a href="#vibe-coding">Vibe Coding</a>
+      <a href="#thoughts">Thoughts</a>
+    </nav>
 
-  <body>
-    <div class="page-layout">
-      <nav class="sidebar" aria-label="Section Navigation">
-        <a href="#about">About</a>
-        <a href="#presentation">Presentation</a>
-        <a href="#projects">Projects</a>
-        <a href="#exercises">Exercises</a>
-        <a href="#vibe-coding">Vibe Coding</a>
-        <a href="#thoughts">Thoughts</a>
-      </nav>
+    <main class="main-content">
+      <section id="about">
+        <h1>Yuheng Lin</h1>
+        <p>This is my website for <i>IML300 class</i>. Hi!</p>
+        <p>I like dragons</p>
+      </section>
 
-      <main class="main-content">
-        <section id="about">
-          <h1>Yuheng Lin</h1>
-          <p>This is my website for <i>IML300 class</i>. Hi!</p>
-          <p>I like dragons</p>
-        </section>
+      <section id="presentation">
+        <h1>Presentation</h1>
+        <a id="canva-link" href="#" target="_blank" rel="noopener">Pecha Kucha: On vibe coding</a>
+      </section>
 
-        <section id="presentation">
-          <h1>Presentation</h1>
-          <a id="canva-link" href="#" target="_blank" rel="noopener">Pecha Kucha: On vibe coding</a>
-        </section>
+      <section id="projects">
+        <h1>Projects</h1>
 
-        <section id="projects">
-          <h1>Projects</h1>
-          
-          <div class="project-block">
-            <h2>Project 1: Interactive Audio & Visual with p5.js</h2>
-            <p class="project-desc">When I hear we have to combine visual and sound together in this project, I had the idea of making a song visualization program. I used the song "Piano History" by Sakuzyo, and I made a program that it will paint boxes with higher frequency and higher hue and brightness when the song gets louder to make the song's emotion visualized.</p>
-            <a id="p1-link" href="#" target="_blank" rel="noopener">Final: Piano History</a>
-            <div class="project-iframe-wrapper">
-              <iframe id="p1-iframe" src="about:blank" title="Piano History" loading="lazy"></iframe>
-            </div>
+        <div class="project-block">
+          <h2>Project 1: Interactive Audio &amp; Visual with p5.js</h2>
+          <p class="project-desc">When I hear we have to combine visual and sound together in this project, I had the idea of making a song visualization program. I used the song "Piano History" by Sakuzyo, and I made a program that it will paint boxes with higher frequency and higher hue and brightness when the song gets louder to make the song's emotion visualized.</p>
+          <a id="p1-link" href="#" target="_blank" rel="noopener">Final: Piano History</a>
+          <div class="project-iframe-wrapper">
+            <iframe id="p1-iframe" src="about:blank" title="Piano History" loading="lazy"></iframe>
           </div>
+        </div>
 
-          <div class="project-block">
-            <h2>Project 2: HyperNarrative</h2>
-            <p class="project-desc">I like the idea of treating website like a game, so I have made this Narrative website very similar to a story game. The viewer (the player) are put in a quick simulation of a character that is burned out and is trying to overcome burnout through different means. I also incorporated a mini game within this work to further simulate the consequence of each path.</p>
-            <div class="project-links">
-              <a id="p2-concept" href="#" target="_blank" rel="noopener">Concept</a>
-              <a href="midnightCram/pages/index.html">Final: MidnightCram</a>
-            </div>
-            <div class="project-web-wrapper">
-              <iframe src="midnightCram/pages/index.html" title="MidnightCram" loading="lazy"></iframe>
-            </div>
+        <div class="project-block">
+          <h2>Project 2: HyperNarrative</h2>
+          <p class="project-desc">I like the idea of treating website like a game, so I have made this Narrative website very similar to a story game. The viewer (the player) are put in a quick simulation of a character that is burned out and is trying to overcome burnout through different means. I also incorporated a mini game within this work to further simulate the consequence of each path.</p>
+          <div class="project-links">
+            <a id="p2-concept" href="#" target="_blank" rel="noopener">Concept</a>
+            <a href="midnightCram/pages/index.html">Final: MidnightCram</a>
           </div>
-
-          <div class="project-block">
-            <h2>Project 3: Networked Care</h2>
-            <p class="project-desc">Inspired Cyberfeminism Index, Silent B is a website that gathers scholar research related to the topic of "Bi-erasure", and aims to gather story from people who have experienced "Bi-erasure". I created this work as I am seeing an interesting trend of bisexual people (especially in environment that is hotile to any queer individual): They are often seen as the absurd one by the hetero world, yet also the "potential traitor" for the queer world. In other words, they are at an intersection point. And I believe it is important to have a website like this for people to share their experiences.</p>
-            <div class="project-links">
-              <a id="p3-concept" href="#" target="_blank" rel="noopener">Concept</a>
-              <a href="silentB/pages/index.html">Final: Silent B</a>
-            </div>
-            <div class="project-web-wrapper">
-              <iframe src="silentB/pages/index.html" title="Silent B" loading="lazy"></iframe>
-            </div>
+          <div class="project-web-wrapper">
+            <iframe src="midnightCram/pages/index.html" title="MidnightCram" loading="lazy"></iframe>
           </div>
-        </section>
+        </div>
 
-        <section id="exercises">
-          <h1>Exercises</h1>
-          <div class="exercises-grid" id="exercises-grid"></div>
-        </section>
+        <div class="project-block">
+          <h2>Project 3: Networked Care</h2>
+          <p class="project-desc">Inspired Cyberfeminism Index, Silent B is a website that gathers scholar research related to the topic of "Bi-erasure", and aims to gather story from people who have experienced "Bi-erasure". I created this work as I am seeing an interesting trend of bisexual people (especially in environment that is hotile to any queer individual): They are often seen as the absurd one by the hetero world, yet also the "potential traitor" for the queer world. In other words, they are at an intersection point. And I believe it is important to have a website like this for people to share their experiences.</p>
+          <div class="project-links">
+            <a id="p3-concept" href="#" target="_blank" rel="noopener">Concept</a>
+            <a href="silentB/pages/index.html">Final: Silent B</a>
+          </div>
+          <div class="project-web-wrapper">
+            <iframe src="silentB/pages/index.html" title="Silent B" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
 
-        <section id="vibe-coding">
-          <h1>Vibe Coding</h1>
-          <div class="vibe-grid" id="vibe-grid"></div>
-        </section>
+      <section id="exercises">
+        <h1>Exercises</h1>
+        <div class="exercises-grid" id="exercises-grid"></div>
+      </section>
 
-        <section id="thoughts">
-          <h1>Vibe coding reflection</h1>
-          <p class="project-desc">Before this class, I had only heard about the term "vibe coding". Through the progression of course, I have learned how vibe coding can be powerful tool, but also could create website that are less secure, less imagination, and/or less "personality". Vibe coded website without careful take and visions could easily produce slop rather than a work of passion. In other words, it is a dual end sword. It lowers the entry level of programming, but without a vision and effort in understanding the code we might end up with worse websites. </p>
-          <p class="project-desc">I enjoyed how vibecoding can easily speed up the coding process, but in the same time I have found my self disencouraged to truly learn the logic behind the code at times. While we say vibe coding is meant to be tool to reduce the redundant workload, does that include the design of the website? In a time where front end web design has been nearly replaced by AI, what is the future of web design?  </p>
-        </section>
+      <section id="vibe-coding">
+        <h1>Vibe Coding</h1>
+        <div class="vibe-grid" id="vibe-grid"></div>
+      </section>
 
-        <footer>Fall, 2026.</footer>
-      </main>
-    </div>
+      <section id="thoughts">
+        <h1>Vibe coding reflection</h1>
+        <p class="project-desc">Before this class, I had only heard about the term "vibe coding". Through the progression of course, I have learned how vibe coding can be powerful tool, but also could create website that are less secure, less imagination, and/or less "personality". Vibe coded website without careful take and visions could easily produce slop rather than a work of passion. In other words, it is a dual end sword. It lowers the entry level of programming, but without a vision and effort in understanding the code we might end up with worse websites.</p>
+        <p class="project-desc">I enjoyed how vibecoding can easily speed up the coding process, but in the same time I have found my self disencouraged to truly learn the logic behind the code at times. While we say vibe coding is meant to be tool to reduce the redundant workload, does that include the design of the website? In a time where front end web design has been nearly replaced by AI, what is the future of web design?</p>
+      </section>
 
-    <script>
-      // 1. Presentation & Project Links (split domains so clipboard won't strip paths)
-      const p5Base = "https://editor." + "p5js.org/yuhengl/";
-      const docsBase = "https://docs." + "google." + "com/document/d/";
+      <footer>Fall, 2026.</footer>
+    </main>
+  </div>
 
-      document.getElementById("canva-link").href = "https://canva." + "link/voays20n1gw09pv";
-      document.getElementById("p1-link").href = p5Base + "sketches/t3hpUk39i";
-      document.getElementById("p1-iframe").src = p5Base + "full/t3hpUk39i";
-      document.getElementById("p2-concept").href = docsBase + "19sbs8IQBABxmT-XnrcBNQi4mfF0EwUgNsGWiBJUhjO0/edit?usp=sharing";
-      document.getElementById("p3-concept").href = docsBase + "1e70PLnLFdaPUhekuojry549aUjcGHJ9OldUkA19Qg3A/edit?usp=sharing";
+  <script>
+    // 1. Presentation & Project Links (split domains so clipboard won't strip paths)
+    const p5Base = "https://editor." + "p5js.org/yuhengl/";
+    const docsBase = "https://docs." + "google." + "com/document/d/";
 
-      // 2. p5.js Exercises
-      const sketches = [
-        { name: "p5.js sketch 1: E1 Face", link: "sketches/T1LtswlAx", embed: "full/i1_PORbOr" },
-        { name: "p5.js sketch 2: E2 Drawing Tools", link: "sketches/3gy7wEF0-", embed: "full/3gy7wEF0-" },
-        { name: "p5.js sketch 3: E3 Iterative Pattern", link: "sketches/IGqqqUUW0", embed: "full/IGqqqUUW0" },
-        { name: "p5.js sketch 3b: E3 Stable Pattern", link: "full/fHHlS3cQ3", embed: "full/fHHlS3cQ3" },
-        { name: "p5.js sketch 4: E4 Music Video", link: "sketches/QIYzCOEeT", embed: "full/QIYzCOEeT" },
-        { name: "p5.js sketch 5: E5 Creative Tools", link: "sketches/Zf7JPab2F", embed: "full/Zf7JPab2F" }
-      ];
+    document.getElementById("canva-link").href = "https://canva." + "link/voays20n1gw09pv";
+    document.getElementById("p1-link").href = p5Base + "sketches/t3hpUk39i";
+    document.getElementById("p1-iframe").src = p5Base + "full/t3hpUk39i";
+    document.getElementById("p2-concept").href = docsBase + "19sbs8IQBABxmT-XnrcBNQi4mfF0EwUgNsGWiBJUhjO0/edit?usp=sharing";
+    document.getElementById("p3-concept").href = docsBase + "1e70PLnLFdaPUhekuojry549aUjcGHJ9OldUkA19Qg3A/edit?usp=sharing";
 
-      const grid = document.getElementById("exercises-grid");
-      sketches.forEach((s) => {
-        grid.innerHTML += `
-          <div class="sketch-card">
-            <a href="${p5Base}${s.link}" target="_blank" rel="noopener">${s.name}</a>
-            <div class="iframe-wrapper">
-              <iframe src="${p5Base}${s.embed}" title="${s.name}" loading="lazy"></iframe>
+    // 2. p5.js Exercises
+    const sketches = [
+      { name: "p5.js sketch 1: E1 Face", link: "sketches/T1LtswlAx", embed: "full/i1_PORbOr" },
+      { name: "p5.js sketch 2: E2 Drawing Tools", link: "sketches/3gy7wEF0-", embed: "full/3gy7wEF0-" },
+      { name: "p5.js sketch 3: E3 Iterative Pattern", link: "sketches/IGqqqUUW0", embed: "full/IGqqqUUW0" },
+      { name: "p5.js sketch 3b: E3 Stable Pattern", link: "full/fHHlS3cQ3", embed: "full/fHHlS3cQ3" },
+      { name: "p5.js sketch 4: E4 Music Video", link: "sketches/QIYzCOEeT", embed: "full/QIYzCOEeT" },
+      { name: "p5.js sketch 5: E5 Creative Tools", link: "sketches/Zf7JPab2F", embed: "full/Zf7JPab2F" }
+    ];
+
+    const grid = document.getElementById("exercises-grid");
+    sketches.forEach((s) => {
+      grid.innerHTML += `
+        <div class="sketch-card">
+          <a href="${p5Base}${s.link}" target="_blank" rel="noopener">${s.name}</a>
+          <div class="iframe-wrapper">
+            <iframe src="${p5Base}${s.embed}" title="${s.name}" loading="lazy"></iframe>
+          </div>
+        </div>
+      `;
+    });
+
+    // 3. Vibe Coding Projects (Add your descriptions inside the quotes below)
+    const claudeBase = "https://claude." + "ai/public/artifacts/";
+    const lovableSuffix = ".lovable." + "app/";
+
+    const vibeProjects = [
+      {
+        name: "VibeCode 1: History of the Camera",
+        url: claudeBase + "5825aa44-b75f-4f84-9b71-c4ccd888b2da",
+        embeddable: false,
+        description: "I used Claude.AI and entered the prompt “make a website that talks about the history of cameras. The overall theme /art direction of the website being something similar to object detection, where the focus is boxed and identified/named”. Claude came up with a website that works as a platform to teach people about the history of camera development with the flavor of modern cameras HUD as the website theme."
+      },
+      {
+        name: "VibeCode 2: Interactive Bubble Canvas",
+        url: claudeBase + "65f3202e-6372-4140-bdba-e7f8ea544b05",
+        embeddable: false,
+        description: "Inspired by *What Screen Want* by Frank Chimero, I prompted Claude AI to create this interactive website where when you click anywhere on the page it forms a new image (like how Frank Chimero mentioned how screen can display anything), and unlike the map dictating where everything should look like, the user can click the image always expecting a bit different, breaking the standardized patterns"
+      },
+      {
+        name: "VibeCode 3: Recur",
+        url: "https://meta-web-nest" + lovableSuffix,
+        embeddable: true,
+        description: "Inspired by this week's article by Laurel Schwulst, I prompted Loveable AI to make a website that is "nested". As the website can be like a canvas, be anything, make anything, contain anything, and even contain the website that once contained anything. It serve both as a window to the past and the future, it creates and seals the future at once."
+      },
+      {
+        name: "VibeCode 4: Underwatch",
+        url: "https://observe-and-explain-02" + lovableSuffix,
+        embeddable: true,
+        description: "I prompted Loveable AI to make a website on the topic of surveillance after reading Sydette Harry's article Everyone Watches, Nobody Sees: How Black Women Disrupt Surveillance Theory . In the article, I found the concept souveillance very interesting as a method to challenge surveillance from higher power that are assumed to have the right to record from above. Thus I prompted it to make a souveillance practice website while encouraging user to identify what they recorded, and what are they representing."
+      },
+      {
+        name: "VibeCode 5: News Duo Scope",
+        url: "https://news-duo-scope" + lovableSuffix,
+        embeddable: true,
+        description: "I was inspired by Chimamanda Ngozi Adichie's Ted Talk, \"The danger of a single story\". I prompted Loveable Ai to make a website showing recent news that when user hovers above the news block, the website reminds the user to always think beyond this single perspective, to always embrace complexity in the media world."
+      },
+      {
+        name: "VibeCode 6: Echoes of Passion",
+        url: "https://echoes-of-passion" + lovableSuffix,
+        embeddable: true,
+        description: "Inspired by the work \"Unerasable Characters III\" from Winnie Soon, I prompted lovable AI to make a website echoing the idea of how internet leave traces, and thus can be seen as a new means of resistance as they are *unerasable*"
+      },
+      {
+        name: "VibeCode 7: Quiet Shelf Switch",
+        url: "https://quiet-shelf-switch" + lovableSuffix,
+        embeddable: true,
+        description: "Inspired by the article \"Designing for Cognitive Differences\" by Brandon Gregory, I prompted lovable AI to make a website that have 2 mode: the website can be toggled between the stressful chaos style and calming book shelf style using the button at the lower corner. The drastic difference between two further emphasize the importance of having the user in mind."
+      },
+      {
+        name: "VibeCode 8: Resilient Roots",
+        url: "https://resilient-roots-art-branches" + lovableSuffix,
+        embeddable: true,
+        description: "Inspired by Xin Liu's work DNA Series, I prompted Lovable AI to code a website that draws out a map of human development in art and sciences and how technology development at time assisted a form of resistance, and invites the viewer of the website to also take advantage of technology as a method of resistance."
+      },
+      {
+        name: "VibeCode 9: Code in Concert",
+        url: "https://code-in-concert" + lovableSuffix,
+        embeddable: true,
+        description: " Inspired by Olivia Jack and their Hydra related live coding performances and works, I prompted Lovable AI to code a website that act as a coding guide for the user. It invites the user to experience the art of using something seemingly cold like code to make something beautiful"
+      },
+      {
+        name: "VibeCode 10 (Modified)",
+        url: "vibeCodeFix/index.html",
+        embeddable: true,
+        description: "Modified upon VibeCode9, changed font and colors in CSS"
+      }
+    ];
+
+    const vibeGrid = document.getElementById("vibe-grid");
+    vibeProjects.forEach((v) => {
+      const descHTML = v.description ? `<p class="vibe-desc">${v.description}</p>` : "";
+      if (v.embeddable) {
+        vibeGrid.innerHTML += `
+          <div class="vibe-card">
+            <a href="${v.url}" target="_blank" rel="noopener">${v.name} ↗</a>
+            ${descHTML}
+            <div class="vibe-iframe-wrapper">
+              <iframe src="${v.url}" title="${v.name}" loading="lazy"></iframe>
             </div>
           </div>
         `;
-      });
-
-      // 3. Vibe Coding Projects (including VibeCode 10 local embed)
-      const claudeBase = "https://claude." + "ai/public/artifacts/";
-      const lovableSuffix = ".lovable." + "app/";
-
-      const vibeProjects = [
-        { name: "VibeCode 1 (Claude Artifact)", url: claudeBase + "5825aa44-b75f-4f84-9b71-c4ccd888b2da", embeddable: false },
-        { name: "VibeCode 2 (Claude Artifact)", url: claudeBase + "65f3202e-6372-4140-bdba-e7f8ea544b05", embeddable: false },
-        { name: "VibeCode 3: Recur", url: "https://meta-web-nest" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 4: Underwatch", url: "https://observe-and-explain-02" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 5: News Duo Scope", url: "https://news-duo-scope" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 6: Echoes of Passion", url: "https://echoes-of-passion" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 7: Quiet Shelf Switch", url: "https://quiet-shelf-switch" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 8: Resilient Roots", url: "https://resilient-roots-art-branches" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 9: Code in Concert", url: "https://code-in-concert" + lovableSuffix, embeddable: true },
-        { name: "VibeCode 10 (Modified)", url: "vibeCodeFix/index.html", embeddable: true }
-      ];
-
-      const vibeGrid = document.getElementById("vibe-grid");
-      vibeProjects.forEach((v) => {
-        if (v.embeddable) {
-          vibeGrid.innerHTML += `
-            <div class="vibe-card">
-              <a href="${v.url}" target="_blank" rel="noopener">${v.name} ↗</a>
-              <div class="vibe-iframe-wrapper">
-                <iframe src="${v.url}" title="${v.name}" loading="lazy"></iframe>
-              </div>
-            </div>
-          `;
-        } else {
-          vibeGrid.innerHTML += `
-            <div class="vibe-card">
-              <a href="${v.url}" target="_blank" rel="noopener">${v.name} ↗</a>
-              <a href="${v.url}" target="_blank" rel="noopener" class="vibe-link-placeholder">
-                <span>Claude Artifact</span>
-                <small>Click to open interactive prototype ↗</small>
-              </a>
-            </div>
-          `;
-        }
-      });
-    </script>
-  </body>
+      } else {
+        vibeGrid.innerHTML += `
+          <div class="vibe-card">
+            <a href="${v.url}" target="_blank" rel="noopener">${v.name} ↗</a>
+            ${descHTML}
+            <a href="${v.url}" target="_blank" rel="noopener" class="vibe-link-placeholder">
+              <span>Claude Artifact</span>
+              <small>Click to open interactive prototype ↗</small>
+            </a>
+          </div>
+        `;
+      }
+    });
+  </script>
+</body>
 </html>
